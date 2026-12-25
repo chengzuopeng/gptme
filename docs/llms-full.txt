@@ -22842,7 +22842,7 @@ Code size
 ---------
 
 
-Profile: **monorepo** · 361,320 source lines · 541,217 test lines · generated 2026-12-24T12:23:59+00:00
+Profile: **monorepo** · 361,320 source lines · 541,217 test lines · generated 2026-12-25T12:09:37+00:00
 
 Counts exclude prose and configuration files.
 
